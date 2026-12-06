@@ -1,0 +1,82 @@
+,Benchmark,Strategy
+Start Period,2019-03-01,2019-03-01
+End Period,2026-12-04,2026-12-04
+Risk-Free Rate,0,0
+Time in Market,1.0,1.0
+Cumulative Return,2.0,1.35
+CAGR﹪,0.15,0.12
+Sharpe,0.92,1.16
+Prob. Sharpe Ratio,0.99,1.0
+Smart Sharpe,0.88,1.11
+Sortino,1.27,1.71
+Smart Sortino,1.22,1.64
+Sortino/√2,0.9,1.21
+Smart Sortino/√2,0.86,1.16
+Omega,1.18,1.24
+Max Drawdown,-0.34,-0.1
+Max DD Date,2020-03-23,2020-03-18
+Max DD Period Start,2020-02-20,2020-02-20
+Max DD Period End,2021-01-07,2020-06-02
+Longest DD Days,342,293
+Volatility (ann.),0.17,0.1
+R^2,0.4,0.4
+Information Ratio,-0.02,-0.02
+Calmar,0.45,1.14
+Skew,-0.58,-0.04
+Kurtosis,7.61,5.08
+Ulcer Performance Index,29.55,55.16
+Risk-Adjusted Return,0.15,0.12
+Risk-Return Ratio,0.06,0.07
+Avg. Return,0,0
+Avg. Win,0.01,0
+Avg. Loss,-0.01,0
+Win/Loss Ratio,0.92,0.96
+Profit Ratio,0.76,0.82
+Expected Daily,0,0
+Expected Monthly,0.01,0.01
+Expected Yearly,0.15,0.11
+Kelly Criterion,0.07,0.08
+Risk of Ruin,0,0
+Daily Value-at-Risk,-0.02,-0.01
+Expected Shortfall (cVaR),-0.03,-0.01
+Max Consecutive Wins,12.0,11.0
+Max Consecutive Losses,7.0,6.0
+Gain/Pain Ratio,0.18,0.24
+Gain/Pain (1M),1.19,1.91
+Payoff Ratio,0.92,0.96
+Profit Factor,1.18,1.24
+Common Sense Ratio,1.15,1.35
+CPC Index,0.6,0.66
+Tail Ratio,0.97,1.09
+Outlier Win Ratio,3.79,4.34
+Outlier Loss Ratio,4.47,4.23
+MTD,0,0
+3M,0.02,0
+6M,0.04,0.13
+YTD,0.16,0.31
+1Y,0.16,0.33
+3Y (ann.),0.17,0.18
+5Y (ann.),0.11,0.14
+10Y (ann.),0.15,0.12
+All-time (ann.),0.15,0.12
+Best Day,0.09,0.04
+Worst Day,-0.08,-0.04
+Best Month,0.11,0.09
+Worst Month,-0.09,-0.05
+Best Year,0.41,0.31
+Worst Year,-0.14,0.01
+Avg. Drawdown,-0.02,-0.01
+Avg. Drawdown Days,19,21
+Recovery Factor,3.59,8.87
+Ulcer Index,0.07,0.02
+Serenity Index,1.1,4.03
+Avg. Up Month,0.04,0.02
+Avg. Down Month,-0.04,-0.02
+Win Days,0.55,0.55
+Win Month,0.63,0.65
+Win Quarter,0.78,0.75
+Win Year,0.88,1.0
+Beta,-,0.37
+Alpha,-,0.06
+Correlation,-,0.63%
+Treynor Ratio,-,3.65%

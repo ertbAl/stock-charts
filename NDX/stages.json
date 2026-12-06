@@ -1,0 +1,728 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "NVDA": "D3",
+    "AAPL": "U3",
+    "MSFT": "D1",
+    "AMZN": "U3",
+    "GOOGL": "D3",
+    "GOOG": "D3",
+    "AVGO": "D3",
+    "META": "D2",
+    "TSLA": "U3",
+    "WMT": "U3",
+    "ASML": "D3",
+    "COST": "U3",
+    "NFLX": "D3",
+    "MU": "D3",
+    "PLTR": "D1",
+    "AMD": "D2",
+    "CSCO": "D3",
+    "AMAT": "D3",
+    "LRCX": "D3",
+    "TMUS": "U1",
+    "LIN": "U2",
+    "INTC": "D3",
+    "PEP": "U2",
+    "KLAC": "D3",
+    "AMGN": "U3",
+    "TXN": "U2",
+    "GILD": "U3",
+    "ISRG": "U3",
+    "ARM": "D3",
+    "SHOP": "D2",
+    "ADI": "D3",
+    "PDD": "U2",
+    "HON": "U2",
+    "QCOM": "D3",
+    "APP": "U2",
+    "BKNG": "D3",
+    "PANW": "U3",
+    "INTU": "D2",
+    "VRTX": "U3",
+    "SBUX": "U2",
+    "CMCSA": "U2",
+    "CEG": "D3",
+    "CRWD": "D1",
+    "ADBE": "D2",
+    "WDC": "D3",
+    "STX": "D3",
+    "MRVL": "D3",
+    "MELI": "D3",
+    "MAR": "U3",
+    "ADP": "U3",
+    "REGN": "U3",
+    "CDNS": "D3",
+    "SNPS": "D2",
+    "CSX": "U2",
+    "ORLY": "U3",
+    "ABNB": "U3",
+    "MDLZ": "U3",
+    "MNST": "D3",
+    "AEP": "U2",
+    "ROST": "D3",
+    "CTAS": "U3",
+    "DASH": "D3",
+    "PCAR": "D3",
+    "FTNT": "D2",
+    "BKR": "D3",
+    "MPWR": "U1",
+    "FANG": "D3",
+    "FAST": "U3",
+    "ADSK": "U3",
+    "EXC": "U2",
+    "NXPI": "U2",
+    "XEL": "U2",
+    "FER": "U2",
+    "IDXX": "U3",
+    "ALNY": "D3",
+    "MSTR": "D2",
+    "DDOG": "D3",
+    "PYPL": "U3",
+    "ODFL": "D3",
+    "CCEP": "U3",
+    "TRI": "U3",
+    "TTWO": "U2",
+    "ROP": "U3",
+    "KDP": "U3",
+    "MCHP": "D3",
+    "AXON": "D3",
+    "WDAY": "D1",
+    "PAYX": "U2",
+    "GEHC": "U3",
+    "CPRT": "U2",
+    "DXCM": "D2",
+    "MRNA": "U3",
+    "ALAB": "D3",
+    "CRWV": "D3",
+    "HONA": null,
+    "LITE": "D3",
+    "NBIS": "D3",
+    "RKLB": "D3",
+    "SNDK": "D3",
+    "SPCX": "D2",
+    "TER": "D3"
+  },
+  "crosses": {
+    "NVDA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "AAPL": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-05-22"
+    },
+    "MSFT": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-27"
+    },
+    "AMZN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-27"
+    },
+    "GOOGL": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "GOOG": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "AVGO": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-11"
+    },
+    "META": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "TSLA": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-27"
+    },
+    "WMT": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-20"
+    },
+    "ASML": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "COST": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-13"
+    },
+    "NFLX": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "MU": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "PLTR": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-06"
+    },
+    "AMD": {
+      "from": "U3",
+      "to": "D2",
+      "date": "2026-11-06"
+    },
+    "CSCO": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "AMAT": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "LRCX": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "TMUS": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-27"
+    },
+    "LIN": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-10-30"
+    },
+    "INTC": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "PEP": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "KLAC": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "AMGN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "TXN": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "GILD": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-09-04"
+    },
+    "ISRG": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "ARM": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "SHOP": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-12-04"
+    },
+    "ADI": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "PDD": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "HON": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "QCOM": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-30"
+    },
+    "APP": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "BKNG": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "PANW": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "INTU": {
+      "from": "U3",
+      "to": "D2",
+      "date": "2026-11-27"
+    },
+    "VRTX": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "SBUX": {
+      "from": "D3",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "CMCSA": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "CEG": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "CRWD": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-20"
+    },
+    "ADBE": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "WDC": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "STX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "MRVL": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "MELI": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "MAR": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-27"
+    },
+    "ADP": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "REGN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "CDNS": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "SNPS": {
+      "from": "U3",
+      "to": "D2",
+      "date": "2026-11-27"
+    },
+    "CSX": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "ORLY": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "ABNB": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "MDLZ": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "MNST": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "AEP": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-10-30"
+    },
+    "ROST": {
+      "from": "D1",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "CTAS": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "DASH": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "PCAR": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-30"
+    },
+    "FTNT": {
+      "from": "U3",
+      "to": "D2",
+      "date": "2026-11-06"
+    },
+    "BKR": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "MPWR": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "FANG": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "FAST": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-07-24"
+    },
+    "ADSK": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "EXC": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "NXPI": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "XEL": {
+      "from": "D3",
+      "to": "U2",
+      "date": "2026-10-30"
+    },
+    "FER": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "IDXX": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-20"
+    },
+    "ALNY": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-01-16"
+    },
+    "MSTR": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "DDOG": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "PYPL": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "ODFL": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "CCEP": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "TRI": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "TTWO": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "ROP": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "KDP": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "MCHP": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-30"
+    },
+    "AXON": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "WDAY": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-20"
+    },
+    "PAYX": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "GEHC": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "CPRT": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "DXCM": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-12-04"
+    },
+    "MRNA": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "ALAB": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "CRWV": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "HONA": null,
+    "LITE": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "NBIS": {
+      "from": "U3",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "RKLB": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "SNDK": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "SPCX": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "TER": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-30"
+    }
+  },
+  "names": {
+    "NVDA": "Nvidia",
+    "AAPL": "Apple Inc.",
+    "MSFT": "Microsoft",
+    "AMZN": "Amazon",
+    "GOOGL": "Alphabet Inc. (Class A)",
+    "GOOG": "Alphabet Inc. (Class C)",
+    "AVGO": "Broadcom Inc.",
+    "META": "Meta Platforms",
+    "TSLA": "Tesla, Inc.",
+    "WMT": "Walmart",
+    "ASML": "ASML Holding",
+    "COST": "Costco",
+    "NFLX": "Netflix",
+    "MU": "Micron Technology",
+    "PLTR": "Palantir Technologies",
+    "AMD": "Advanced Micro Devices Inc.",
+    "CSCO": "Cisco",
+    "AMAT": "Applied Materials",
+    "LRCX": "Lam Research",
+    "TMUS": "T-Mobile US",
+    "LIN": "Linde plc",
+    "INTC": "Intel",
+    "PEP": "PepsiCo",
+    "KLAC": "KLA Corporation",
+    "AMGN": "Amgen",
+    "TXN": "Texas Instruments",
+    "GILD": "Gilead Sciences",
+    "ISRG": "Intuitive Surgical",
+    "ARM": "Arm Holdings",
+    "SHOP": "Shopify",
+    "ADI": "Analog Devices",
+    "PDD": "PDD Holdings",
+    "HON": "Honeywell",
+    "QCOM": "Qualcomm",
+    "APP": "Applovin Corp",
+    "BKNG": "Booking Holdings",
+    "PANW": "Palo Alto Networks",
+    "INTU": "Intuit",
+    "VRTX": "Vertex Pharmaceuticals",
+    "SBUX": "Starbucks",
+    "CMCSA": "Comcast",
+    "CEG": "Constellation Energy",
+    "CRWD": "CrowdStrike",
+    "ADBE": "Adobe Inc.",
+    "WDC": "Western Digital",
+    "STX": "Seagate Technology Holdings",
+    "MRVL": "Marvell Technology",
+    "MELI": "MercadoLibre",
+    "MAR": "Marriott International",
+    "ADP": "ADP",
+    "REGN": "Regeneron Pharmaceuticals",
+    "CDNS": "Cadence Design Systems",
+    "SNPS": "Synopsys",
+    "CSX": "CSX Corporation",
+    "ORLY": "O'Reilly Automotive",
+    "ABNB": "Airbnb",
+    "MDLZ": "Mondelez International",
+    "MNST": "Monster Beverage",
+    "AEP": "American Electric Power",
+    "ROST": "Ross Stores",
+    "CTAS": "Cintas",
+    "DASH": "DoorDash",
+    "PCAR": "Paccar",
+    "FTNT": "Fortinet",
+    "BKR": "Baker Hughes",
+    "MPWR": "Monolithic Power Systems",
+    "FANG": "Diamondback Energy",
+    "FAST": "Fastenal",
+    "ADSK": "Autodesk",
+    "EXC": "Exelon",
+    "NXPI": "NXP Semiconductors",
+    "XEL": "Xcel Energy",
+    "FER": "Ferrovial SE",
+    "IDXX": "Idexx Laboratories",
+    "ALNY": "Alnylam Pharmaceuticals",
+    "MSTR": "MicroStrategy Inc.",
+    "DDOG": "Datadog",
+    "PYPL": "PayPal",
+    "ODFL": "Old Dominion Freight Line",
+    "CCEP": "Coca-Cola Europacific Partners",
+    "TRI": "Thomson Reuters Corporation",
+    "TTWO": "Take-Two Interactive",
+    "ROP": "Roper Technologies",
+    "KDP": "Keurig Dr Pepper",
+    "MCHP": "Microchip Technology",
+    "AXON": "Axon Enterprise Inc.",
+    "WDAY": "Workday, Inc.",
+    "PAYX": "Paychex",
+    "GEHC": "GE HealthCare",
+    "CPRT": "Copart",
+    "DXCM": "DexCom",
+    "MRNA": "Moderna",
+    "ALAB": "Astera Labs",
+    "CRWV": "CoreWeave Class A",
+    "HONA": "Honeywell Aerospace",
+    "LITE": "Lumentum Holdings",
+    "NBIS": "Nebius Group Class A",
+    "RKLB": "Rocket Lab",
+    "SNDK": "Sandisk",
+    "SPCX": "Space Exploration Technologies",
+    "TER": "Teradyne"
+  }
+}

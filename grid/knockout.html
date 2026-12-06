@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knockout-Danger Screen</title>
+<style>
+:root { --bg:#0a0f17; --card:#0f1c2d; --border:rgba(45,217,195,.15); --accent:#2dd9c3; --muted:#7a8fa8; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:#f4f7fb; font-family:'Segoe UI',Arial,sans-serif; padding:20px; }
+header { margin-bottom:16px; }
+h1 { font-size:1.2rem; color:var(--accent); letter-spacing:.03em; }
+header .meta { color:var(--muted); font-size:.8rem; margin-top:4px; }
+header .note { color:var(--muted); font-size:.74rem; margin-top:6px; line-height:1.5; max-width:820px; }
+a.back { color:var(--accent); text-decoration:none; font-size:.8rem; }
+table { border-collapse:collapse; width:100%; margin-top:14px; font-size:.82rem; }
+th, td { padding:6px 10px; border-bottom:1px solid var(--border); text-align:left; }
+th { color:var(--accent); font-size:.72rem; letter-spacing:.03em; text-transform:uppercase; }
+td.num { text-align:right; font-family:'Consolas','Courier New',monospace; }
+td.sym { font-weight:700; }
+td.nm { color:var(--muted); }
+td.lvl { color:var(--accent); }
+td.mom { color:#e53935; }
+td.lim { color:#ffb74d; font-weight:700; }
+td.reg { font-size:.7rem; padding:1px 6px; }
+td.reg.DE { color:#64b5f6; }
+td.reg.US { color:#81c784; }
+td.empty { color:var(--muted); text-align:center; padding:40px; }
+</style></head><body>
+<header>
+<a class="back" href="index.html">&lt;- Grid gallery</a>
+<h1>Knockout-Danger Screen</h1>
+<div class="meta">scope: DAX, MDAX, SDAX, TECDAX, SP500, NDX, DJI &middot; 2026-12-06 &middot; signal date 20261206 &middot; 1 candidate(s)</div>
+<div class="note">Stock above a round level with fast downward momentum, level ~1-2 ATR-days away.
+Place a limit BUY at <b>0.99 x level</b> (best expectancy) or <b>0.95 x level</b> (better price, lower fill),
+good-til ~3 sessions. It fills on the intraday knockout overshoot, then tends to snap back.</div>
+</header>
+<table>
+<thead><tr><th>Sym</th><th>Name</th><th>Reg</th><th>Spot</th><th>Level</th>
+<th>Gap ATR</th><th>Mom10</th><th>Limit 0.99g</th><th>Limit 0.95g</th></tr></thead>
+<tbody>
+<tr><td class='sym'>CBK</td><td class='nm'>COMMERZBANK</td><td class='reg DE'>DE</td><td class='num'>31.44</td><td class='num lvl'>30</td><td class='num'>1.23</td><td class='num mom'>-13.5%</td><td class='num lim'>29.70</td><td class='num lim'>28.50</td></tr>
+</tbody></table>
+</body></html>

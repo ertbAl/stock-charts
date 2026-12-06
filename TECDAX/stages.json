@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "SAP": "U3",
+    "DTE": "U1",
+    "IFX": "D3",
+    "SHL": "U3",
+    "QIA": "U3",
+    "SRT3": "U3",
+    "NDX1": "D3",
+    "HAG": "U3",
+    "NEM": "D2",
+    "AIXA": "D3",
+    "FNTN": "U2",
+    "BC8": "D2",
+    "UTDI": "U3",
+    "JEN": "D3",
+    "IOS": "U3",
+    "WAF": "D3",
+    "AFX": "U3",
+    "S92": "D3",
+    "ELG": "D3",
+    "DRW3": "U3",
+    "SMHN": "D3",
+    "TMV": "D3",
+    "AOF": "D2",
+    "OHB": "U1",
+    "EUZ": "U2",
+    "KTN": "D3",
+    "TPE": "D3",
+    "OBCK": "D3",
+    "EVT": "D3",
+    "VBK": "D3"
+  },
+  "crosses": {
+    "SAP": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "DTE": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "IFX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "SHL": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-28"
+    },
+    "QIA": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "SRT3": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "NDX1": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "HAG": {
+      "from": "D3",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "NEM": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-27"
+    },
+    "AIXA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-04"
+    },
+    "FNTN": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "BC8": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "UTDI": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "JEN": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "IOS": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "WAF": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "AFX": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "S92": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "ELG": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "DRW3": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-27"
+    },
+    "SMHN": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "TMV": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "AOF": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-12-04"
+    },
+    "OHB": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "EUZ": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "KTN": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "TPE": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-30"
+    },
+    "OBCK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "EVT": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-06-19"
+    },
+    "VBK": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-25"
+    }
+  },
+  "names": {
+    "SAP": "SAP",
+    "DTE": "DEUTSCHE TELEKOM",
+    "IFX": "INFINEON TECHNOLOGIES",
+    "SHL": "SIEMENS HEALTHINEERS",
+    "QIA": "QIAGEN",
+    "SRT3": "SARTORIUS PREF.",
+    "NDX1": "NORDEX",
+    "HAG": "HENSOLDT",
+    "NEM": "NEMETSCHEK",
+    "AIXA": "AIXTRON",
+    "FNTN": "FREENET",
+    "BC8": "BECHTLE",
+    "UTDI": "UNITED INTERNET",
+    "JEN": "JENOPTIK",
+    "IOS": "IONOS GROUP",
+    "WAF": "SILTRONIC",
+    "AFX": "CARL ZEISS MEDITEC",
+    "S92": "SMA SOLAR TECHNOLOGY",
+    "ELG": "ELMOS SEMICONDUCTOR",
+    "DRW3": "DRAEGERWERK PREF.",
+    "SMHN": "SUSS MICROTEC",
+    "TMV": "TEAMVIEWER AG",
+    "AOF": "ATOSS SOFTWARE",
+    "OHB": "OHB",
+    "EUZ": "ECKERT & ZIEGLER",
+    "KTN": "KONTRON",
+    "TPE": "PVA TEPLA",
+    "OBCK": "OTTOBOCK",
+    "EVT": "EVOTEC",
+    "VBK": "VERBIO"
+  }
+}

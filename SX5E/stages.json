@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "ASML": "D3",
+    "SAP": "U3",
+    "SIE": "D3",
+    "TTE": "U3",
+    "ALV": "U3",
+    "SAN.MC": "D3",
+    "IBE": "U3",
+    "SU": "D3",
+    "AI": "U3",
+    "BBVA": "D2",
+    "UCG": "U1",
+    "AIR": "U2",
+    "SAF": "D3",
+    "SAN.PA": "U3",
+    "OR": "U3",
+    "ENR": "D3",
+    "MC": "D3",
+    "BNP": "U1",
+    "DTE": "U1",
+    "ISP": "D3",
+    "CS": "U3",
+    "INGA": "D2",
+    "MUV2": "U3",
+    "ABI": "U3",
+    "ENEL": "U2",
+    "ITX": "U3",
+    "DG": "U1",
+    "DB1": "U3",
+    "IFX": "D3",
+    "ARGX": "U3",
+    "DHL": "U3",
+    "NDA-FI": "D3",
+    "DBK": "D3",
+    "EL": "U2",
+    "BAYN": "U3",
+    "ENGI": "U1",
+    "BAS": "D1",
+    "ENI": "D1",
+    "RMS": "D3",
+    "RACE": "U3",
+    "BN": "U2",
+    "NOKIA": "D3",
+    "PRX": "D3",
+    "SGO": "U1",
+    "RHM": "D3",
+    "AD": "U2",
+    "ADS": "U2",
+    "MBG": "D3",
+    "ADYEN": "D3",
+    "BMW": "D3"
+  },
+  "crosses": {
+    "ASML": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "SAP": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "SIE": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "TTE": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-10-02"
+    },
+    "ALV": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "SAN.MC": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "IBE": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "SU": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "AI": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "BBVA": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-06"
+    },
+    "UCG": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "AIR": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "SAF": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "SAN.PA": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-13"
+    },
+    "OR": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "ENR": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-08-07"
+    },
+    "MC": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-11"
+    },
+    "BNP": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "DTE": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "ISP": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "CS": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-13"
+    },
+    "INGA": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-06"
+    },
+    "MUV2": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "ABI": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-20"
+    },
+    "ENEL": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "ITX": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "DG": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-13"
+    },
+    "DB1": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-07-24"
+    },
+    "IFX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "ARGX": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-20"
+    },
+    "DHL": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-02"
+    },
+    "NDA-FI": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "DBK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "EL": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-10-30"
+    },
+    "BAYN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "ENGI": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-13"
+    },
+    "BAS": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-12-04"
+    },
+    "ENI": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-12-04"
+    },
+    "RMS": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-07-31"
+    },
+    "RACE": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "BN": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "NOKIA": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "PRX": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-04"
+    },
+    "SGO": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-20"
+    },
+    "RHM": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "AD": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "ADS": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "MBG": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "ADYEN": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "BMW": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    }
+  },
+  "names": {
+    "ASML": "ASML HLDG",
+    "SAP": "SAP",
+    "SIE": "SIEMENS",
+    "TTE": "TOTALENERGIES",
+    "ALV": "ALLIANZ",
+    "SAN.MC": "BCO SANTANDER",
+    "IBE": "IBERDROLA",
+    "SU": "SCHNEIDER ELECTRIC",
+    "AI": "AIR LIQUIDE",
+    "BBVA": "BCO BILBAO VIZCAYA ARGENTARIA",
+    "UCG": "UNICREDIT",
+    "AIR": "AIRBUS",
+    "SAF": "SAFRAN",
+    "SAN.PA": "SANOFI",
+    "OR": "L'OREAL",
+    "ENR": "SIEMENS ENERGY",
+    "MC": "LVMH MOET HENNESSY",
+    "BNP": "BNP PARIBAS",
+    "DTE": "DEUTSCHE TELEKOM",
+    "ISP": "INTESA SANPAOLO",
+    "CS": "AXA",
+    "INGA": "ING GRP",
+    "MUV2": "MUENCHENER RUECK",
+    "ABI": "ANHEUSER-BUSCH INBEV",
+    "ENEL": "ENEL",
+    "ITX": "Industria de Diseno Textil SA",
+    "DG": "VINCI",
+    "DB1": "DEUTSCHE BOERSE",
+    "IFX": "INFINEON TECHNOLOGIES",
+    "ARGX": "ARGENX",
+    "DHL": "DHL",
+    "NDA-FI": "NORDEA BANK",
+    "DBK": "DEUTSCHE BANK",
+    "EL": "ESSILORLUXOTTICA",
+    "BAYN": "BAYER",
+    "ENGI": "ENGIE",
+    "BAS": "BASF",
+    "ENI": "ENI",
+    "RMS": "HERMES INTERNATIONAL",
+    "RACE": "FERRARI",
+    "BN": "DANONE",
+    "NOKIA": "NOKIA",
+    "PRX": "Prosus",
+    "SGO": "SAINT GOBAIN",
+    "RHM": "RHEINMETALL",
+    "AD": "AHOLD DELHAIZE",
+    "ADS": "ADIDAS",
+    "MBG": "MERCEDES-BENZ GROUP",
+    "ADYEN": "ADYEN",
+    "BMW": "BMW"
+  }
+}

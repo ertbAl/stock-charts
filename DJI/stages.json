@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "GS": "D3",
+    "CAT": "D3",
+    "MSFT": "D1",
+    "AMGN": "U3",
+    "HD": "U2",
+    "SHW": "U2",
+    "MCD": "U2",
+    "AXP": "D3",
+    "V": "U3",
+    "JPM": "D3",
+    "TRV": "U3",
+    "UNH": "D3",
+    "AAPL": "U3",
+    "JNJ": "U3",
+    "IBM": "U2",
+    "HON": "U2",
+    "AMZN": "U3",
+    "CVX": "D1",
+    "BA": "D3",
+    "CRM": "D2",
+    "NVDA": "D3",
+    "MMM": "U3",
+    "PG": "U3",
+    "WMT": "U3",
+    "MRK": "D1",
+    "DIS": "U3",
+    "CSCO": "D3",
+    "KO": "U3",
+    "NKE": "D3",
+    "GOOGL": "D3"
+  },
+  "crosses": {
+    "GS": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "CAT": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "MSFT": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-27"
+    },
+    "AMGN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "HD": {
+      "from": "D3",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "SHW": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "MCD": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "AXP": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "V": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-07-02"
+    },
+    "JPM": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "TRV": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "UNH": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "AAPL": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-05-22"
+    },
+    "JNJ": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "IBM": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "HON": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "AMZN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-27"
+    },
+    "CVX": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-27"
+    },
+    "BA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "CRM": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-27"
+    },
+    "NVDA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "MMM": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "PG": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "WMT": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-20"
+    },
+    "MRK": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-20"
+    },
+    "DIS": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-28"
+    },
+    "CSCO": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "KO": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-05-15"
+    },
+    "NKE": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "GOOGL": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    }
+  },
+  "names": {
+    "GS": "The Goldman Sachs Group, Inc.",
+    "CAT": "Caterpillar Inc.",
+    "MSFT": "Microsoft Corporation",
+    "AMGN": "Amgen Inc.",
+    "HD": "The Home Depot, Inc.",
+    "SHW": "Sherwin-Williams",
+    "MCD": "McDonald's Corporation",
+    "AXP": "American Express Company",
+    "V": "Visa Inc.",
+    "JPM": "JPMorgan Chase & Co.",
+    "TRV": "The Travelers Companies, Inc.",
+    "UNH": "UnitedHealth Group Incorporated",
+    "AAPL": "Apple Inc.",
+    "JNJ": "Johnson & Johnson",
+    "IBM": "International Business Machines Corporation",
+    "HON": "Honeywell International Inc.",
+    "AMZN": "Amazon.com, Inc.amazon.com",
+    "CVX": "Chevron Corporation",
+    "BA": "The Boeing Company",
+    "CRM": "Salesforce, Inc.",
+    "NVDA": "Nvidia",
+    "MMM": "3M Company",
+    "PG": "The Procter & Gamble Company",
+    "WMT": "Walmart Inc.",
+    "MRK": "Merck & Co., Inc.",
+    "DIS": "The Walt Disney Company",
+    "CSCO": "Cisco Systems, Inc.",
+    "KO": "The Coca-Cola Company",
+    "NKE": "Nike, Inc.",
+    "GOOGL": "Alphabet Class A"
+  }
+}

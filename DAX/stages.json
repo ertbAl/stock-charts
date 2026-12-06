@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "SAP": "U3",
+    "SIE": "D3",
+    "ALV": "U3",
+    "AIR": "U2",
+    "ENR": "D3",
+    "DTE": "U1",
+    "MUV2": "U3",
+    "IFX": "D3",
+    "DB1": "U3",
+    "DHL": "U3",
+    "DBK": "D3",
+    "BAYN": "U3",
+    "BAS": "D1",
+    "EOAN": "U2",
+    "RWE": "D1",
+    "RHM": "D3",
+    "ADS": "U2",
+    "MBG": "D3",
+    "DTG": "U1",
+    "HEI": "U2",
+    "FRE": "U3",
+    "MRK": "U3",
+    "BMW": "D3",
+    "MTX": "D3",
+    "HNR1": "U3",
+    "SHL": "U3",
+    "CBK": "D3",
+    "VOW3": "D3",
+    "HEN3": "U3",
+    "VNA": "U1",
+    "SY1": "U3",
+    "G1A": "U3",
+    "QIA": "U3",
+    "FME": "D3",
+    "CON": "U2",
+    "BEI": "U3",
+    "BNR": "D2",
+    "ZAL": "U3",
+    "HOT": "D3",
+    "G24": "U3"
+  },
+  "crosses": {
+    "SAP": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "SIE": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "ALV": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "AIR": {
+      "from": "U3",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "ENR": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-08-07"
+    },
+    "DTE": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "MUV2": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "IFX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "DB1": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-07-24"
+    },
+    "DHL": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-02"
+    },
+    "DBK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "BAYN": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "BAS": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-12-04"
+    },
+    "EOAN": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "RWE": {
+      "from": "D2",
+      "to": "D1",
+      "date": "2026-12-04"
+    },
+    "RHM": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "ADS": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "MBG": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "DTG": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "HEI": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "FRE": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "MRK": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "BMW": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "MTX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "HNR1": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-09-04"
+    },
+    "SHL": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-28"
+    },
+    "CBK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "VOW3": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "HEN3": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "VNA": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "SY1": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-04-17"
+    },
+    "G1A": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "QIA": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "FME": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "CON": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "BEI": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "BNR": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-27"
+    },
+    "ZAL": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "HOT": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-11"
+    },
+    "G24": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-10-23"
+    }
+  },
+  "names": {
+    "SAP": "SAP",
+    "SIE": "SIEMENS",
+    "ALV": "ALLIANZ",
+    "AIR": "AIRBUS",
+    "ENR": "SIEMENS ENERGY",
+    "DTE": "DEUTSCHE TELEKOM",
+    "MUV2": "MUENCHENER RUECK",
+    "IFX": "INFINEON TECHNOLOGIES",
+    "DB1": "DEUTSCHE BOERSE",
+    "DHL": "DHL",
+    "DBK": "DEUTSCHE BANK",
+    "BAYN": "BAYER",
+    "BAS": "BASF",
+    "EOAN": "E.ON",
+    "RWE": "RWE",
+    "RHM": "RHEINMETALL",
+    "ADS": "ADIDAS",
+    "MBG": "MERCEDES-BENZ GROUP",
+    "DTG": "DAIMLER TRUCK",
+    "HEI": "HEIDELBERG MATERIALS",
+    "FRE": "FRESENIUS",
+    "MRK": "MERCK",
+    "BMW": "BMW",
+    "MTX": "MTU AERO ENGINES",
+    "HNR1": "HANNOVER RUECK",
+    "SHL": "SIEMENS HEALTHINEERS",
+    "CBK": "COMMERZBANK",
+    "VOW3": "VOLKSWAGEN PREF",
+    "HEN3": "HENKEL PREF",
+    "VNA": "Vonovia SE",
+    "SY1": "SYMRISE",
+    "G1A": "GEA GRP",
+    "QIA": "QIAGEN",
+    "FME": "FRESENIUS MEDICAL CARE",
+    "CON": "CONTINENTAL",
+    "BEI": "BEIERSDORF",
+    "BNR": "BRENNTAG",
+    "ZAL": "ZALANDO",
+    "HOT": "HOCHTIEF",
+    "G24": "SCOUT24"
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "BFSA": "U3",
+    "AFX": "U3",
+    "S92": "D3",
+    "RDC": "D1",
+    "ACT0": "D3",
+    "JUN3": "D3",
+    "SFQ": "U3",
+    "FIE": "U2",
+    "DRW3": "U3",
+    "TNIE": "U3",
+    "JST": "D2",
+    "BOSS": "D3",
+    "SIX2": "U3",
+    "SPG": "U3",
+    "DUE": "D3",
+    "INH": "D1",
+    "TMV": "D3",
+    "1SXP": "D2",
+    "HBH": "U3",
+    "AOF": "D2",
+    "OHB": "U1",
+    "KWS": "D3",
+    "EUZ": "U2",
+    "WAC": "D2",
+    "KTN": "D3",
+    "MLP": "U3",
+    "KSB3": "U1",
+    "VH2": "U3",
+    "SZU": "D2",
+    "1U1": "U3",
+    "CWC": "U3",
+    "TPE": "D3",
+    "SLYG": "D1",
+    "MUX": "U2",
+    "OBCK": "D3",
+    "EVT": "D3",
+    "VOS": "D3",
+    "GFT": "D1",
+    "COK": "D3",
+    "V1NC": "D3",
+    "VBK": "D3",
+    "HFG": "U1",
+    "PBB": "D3",
+    "HYQ": "U2",
+    "BSL": "U1",
+    "YSN": "D1",
+    "EIN3": "U1",
+    "F3C": "D3",
+    "MBB": "U3",
+    "STM": "D3",
+    "GLJ": "U2",
+    "HABA": "D3",
+    "1AST": "D3",
+    "ADV": "D3",
+    "HDD": "D3",
+    "SGL": "D1",
+    "PCZ": "U3",
+    "STO3": "D1",
+    "NOEJ": "D3",
+    "DOU": "D3",
+    "PAT": "U2",
+    "IXX": "D3",
+    "GYC": "U1",
+    "LPK": "D3",
+    "DEQ": "D3",
+    "DBAN": "U1",
+    "DMP": "D3",
+    "PNE3": "D3",
+    "ILM1": "U1",
+    "EKT": "D3"
+  },
+  "crosses": {
+    "BFSA": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-13"
+    },
+    "AFX": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-09"
+    },
+    "S92": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "RDC": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-12-04"
+    },
+    "ACT0": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-11"
+    },
+    "JUN3": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "SFQ": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-20"
+    },
+    "FIE": {
+      "from": "D3",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "DRW3": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-27"
+    },
+    "TNIE": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "JST": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "BOSS": {
+      "from": "D1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "SIX2": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "SPG": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-08-14"
+    },
+    "DUE": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-06-19"
+    },
+    "INH": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-06"
+    },
+    "TMV": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "1SXP": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-12-04"
+    },
+    "HBH": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-08-14"
+    },
+    "AOF": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-12-04"
+    },
+    "OHB": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "KWS": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "EUZ": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "WAC": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "KTN": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "MLP": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-08-07"
+    },
+    "KSB3": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "VH2": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "SZU": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-10-30"
+    },
+    "1U1": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-10-16"
+    },
+    "CWC": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-08-07"
+    },
+    "TPE": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-30"
+    },
+    "SLYG": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-20"
+    },
+    "MUX": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "OBCK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "EVT": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-06-19"
+    },
+    "VOS": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-05-15"
+    },
+    "GFT": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-27"
+    },
+    "COK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-08-28"
+    },
+    "V1NC": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "VBK": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "HFG": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-10-30"
+    },
+    "PBB": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "HYQ": {
+      "from": "D3",
+      "to": "U2",
+      "date": "2026-11-06"
+    },
+    "BSL": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-20"
+    },
+    "YSN": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-20"
+    },
+    "EIN3": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "F3C": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "MBB": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "STM": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "GLJ": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-12-04"
+    },
+    "HABA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-04"
+    },
+    "1AST": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "ADV": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "HDD": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "SGL": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-27"
+    },
+    "PCZ": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-06-26"
+    },
+    "STO3": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-12-04"
+    },
+    "NOEJ": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-06"
+    },
+    "DOU": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "PAT": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "IXX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-11"
+    },
+    "GYC": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-27"
+    },
+    "LPK": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "DEQ": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-07-10"
+    },
+    "DBAN": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-27"
+    },
+    "DMP": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-08-28"
+    },
+    "PNE3": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "ILM1": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-13"
+    },
+    "EKT": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-08-21"
+    }
+  },
+  "names": {
+    "BFSA": "BEFESA SA",
+    "AFX": "CARL ZEISS MEDITEC",
+    "S92": "SMA SOLAR TECHNOLOGY",
+    "RDC": "REDCARE PHARMACY",
+    "ACT0": "ALZCHEM",
+    "JUN3": "JUNGHEINRICH PREF",
+    "SFQ": "SAF-HOLLAND",
+    "FIE": "FIELMANN GROUP",
+    "DRW3": "DRAEGERWERK PREF.",
+    "TNIE": "TONIES",
+    "JST": "JOST WERKE",
+    "BOSS": "HUGO BOSS",
+    "SIX2": "SIXT",
+    "SPG": "SPRINGER NATURE",
+    "DUE": "DUERR",
+    "INH": "INDUS HOLDING",
+    "TMV": "TEAMVIEWER AG",
+    "1SXP": "SCHOTT PHARMA",
+    "HBH": "HORNBACH HDG.PF.SHS.",
+    "AOF": "ATOSS SOFTWARE",
+    "OHB": "OHB",
+    "KWS": "KWS SAAT",
+    "EUZ": "ECKERT & ZIEGLER",
+    "WAC": "WACKER NEUSON",
+    "KTN": "KONTRON",
+    "MLP": "MLP",
+    "KSB3": "KSB PREFERENCE",
+    "VH2": "FRIEDRICH VORWERK GROUP",
+    "SZU": "SUEDZUCKER",
+    "1U1": "1&1",
+    "CWC": "CEWE STIFTUNG",
+    "TPE": "PVA TEPLA",
+    "SLYG": "SHELLY GROUP AD",
+    "MUX": "MUTARES",
+    "OBCK": "OTTOBOCK",
+    "EVT": "EVOTEC",
+    "VOS": "VOSSLOH",
+    "GFT": "GFT TECHNOLOGIES",
+    "COK": "CANCOM",
+    "V1NC": "VINCORION",
+    "VBK": "VERBIO",
+    "HFG": "HELLOFRESH AG",
+    "PBB": "DEUTSCHE PFANDBRIEFBANK",
+    "HYQ": "HYPOPORT",
+    "BSL": "BASLER",
+    "YSN": "SECUNET SCTY.NETWORKS",
+    "EIN3": "EINHELL GERMANY PREF.",
+    "F3C": "SFC ENERGY",
+    "MBB": "MBB",
+    "STM": "STABILUS",
+    "GLJ": "GRENKE N",
+    "HABA": "HAMBORNER REIT",
+    "1AST": "ASTA ENERGY SOLUTIONS",
+    "ADV": "ADTRAN NETWORKS",
+    "HDD": "HEIDELB.DRUCKMASCHINEN",
+    "SGL": "SGL CARBON",
+    "PCZ": "PROCREDIT HOLDING",
+    "STO3": "STO PREFERENCE",
+    "NOEJ": "NORMA GROUP",
+    "DOU": "DOUGLAS",
+    "PAT": "PATRIZIA",
+    "IXX": "INIT",
+    "GYC": "GRAND CITY PROPERTIES",
+    "LPK": "LPKF LASER & ELTN.",
+    "DEQ": "DEUTSCHE EUROSHOP",
+    "DBAN": "DEUTSCHE BETEILIGUNGS",
+    "DMP": "DERMAPHARM HOLDING",
+    "PNE3": "PNE",
+    "ILM1": "MEDIOS",
+    "EKT": "ENERGIEKONTOR"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "date": "2026-12-04",
+    "price_date": "2026-12-04",
+    "timeframe": "weekly",
+    "sma_periods": [
+      4,
+      13,
+      26
+    ],
+    "min_weeks_for_stage": 27,
+    "library_priority": [
+      "tiingo_prices",
+      "ariva_prices",
+      "yfinance_prices",
+      "stooq_prices"
+    ]
+  },
+  "stages": {
+    "LHA": "U2",
+    "TLX": "U3",
+    "SRT3": "U3",
+    "KBX": "D3",
+    "TKA": "D2",
+    "EVK": "D1",
+    "P911": "U2",
+    "NDX1": "D3",
+    "HAG": "U3",
+    "PAH3": "D3",
+    "NEM": "D2",
+    "EVD": "U3",
+    "AIXA": "D3",
+    "TUI1": "U1",
+    "RAA": "U1",
+    "LEG": "U2",
+    "R3NK": "D3",
+    "FNTN": "U2",
+    "FPE3": "U3",
+    "NDA": "D3",
+    "BC8": "D2",
+    "PUM": "U1",
+    "FRA": "U2",
+    "KGX": "D3",
+    "TEG": "U1",
+    "AG1": "D3",
+    "SDF": "D3",
+    "8TRA": "D3",
+    "FTK": "D3",
+    "DWS": "D3",
+    "GBF": "D3",
+    "UTDI": "U3",
+    "TKMS": "D3",
+    "JEN": "D3",
+    "IOS": "U3",
+    "SZG": "D3",
+    "AMV0": "D3",
+    "WCH": "D3",
+    "DEZ": "D3",
+    "DHER": "D3",
+    "KRN": "D3",
+    "HLE": "D3",
+    "WAF": "D3",
+    "AT1": "U1",
+    "RRTL": "D3",
+    "SAX": "U3",
+    "LXS": "D3",
+    "SHA0": "D3",
+    "ELG": "D3",
+    "SMHN": "D3"
+  },
+  "crosses": {
+    "LHA": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "TLX": {
+      "from": "D2",
+      "to": "U3",
+      "date": "2026-07-03"
+    },
+    "SRT3": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-08-21"
+    },
+    "KBX": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "TKA": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-13"
+    },
+    "EVK": {
+      "from": "U3",
+      "to": "D1",
+      "date": "2026-11-27"
+    },
+    "P911": {
+      "from": "D3",
+      "to": "U2",
+      "date": "2026-11-13"
+    },
+    "NDX1": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "HAG": {
+      "from": "D3",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "PAH3": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "NEM": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-27"
+    },
+    "EVD": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-23"
+    },
+    "AIXA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-04"
+    },
+    "TUI1": {
+      "from": "U2",
+      "to": "U1",
+      "date": "2026-12-04"
+    },
+    "RAA": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-10-30"
+    },
+    "LEG": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "R3NK": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-11"
+    },
+    "FNTN": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-27"
+    },
+    "FPE3": {
+      "from": "U2",
+      "to": "U3",
+      "date": "2026-06-12"
+    },
+    "NDA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-04"
+    },
+    "BC8": {
+      "from": "D1",
+      "to": "D2",
+      "date": "2026-11-20"
+    },
+    "PUM": {
+      "from": "U2",
+      "to": "U1",
+      "date": "2026-11-20"
+    },
+    "FRA": {
+      "from": "U1",
+      "to": "U2",
+      "date": "2026-11-20"
+    },
+    "KGX": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "TEG": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-27"
+    },
+    "AG1": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-09"
+    },
+    "SDF": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "8TRA": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-13"
+    },
+    "FTK": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-09"
+    },
+    "DWS": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-27"
+    },
+    "GBF": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-05-08"
+    },
+    "UTDI": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-12-04"
+    },
+    "TKMS": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "JEN": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "IOS": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-10-30"
+    },
+    "SZG": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-16"
+    },
+    "AMV0": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-10-02"
+    },
+    "WCH": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-18"
+    },
+    "DEZ": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "DHER": {
+      "from": "U2",
+      "to": "D3",
+      "date": "2026-11-20"
+    },
+    "KRN": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "HLE": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-07-31"
+    },
+    "WAF": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-25"
+    },
+    "AT1": {
+      "from": "D3",
+      "to": "U1",
+      "date": "2026-11-27"
+    },
+    "RRTL": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-12-04"
+    },
+    "SAX": {
+      "from": "D1",
+      "to": "U3",
+      "date": "2026-11-06"
+    },
+    "LXS": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-07-03"
+    },
+    "SHA0": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-04"
+    },
+    "ELG": {
+      "from": "U1",
+      "to": "D3",
+      "date": "2026-10-23"
+    },
+    "SMHN": {
+      "from": "D2",
+      "to": "D3",
+      "date": "2026-09-18"
+    }
+  },
+  "names": {
+    "LHA": "LUFTHANSA",
+    "TLX": "TALANX",
+    "SRT3": "SARTORIUS PREF.",
+    "KBX": "KNORR BREMSE",
+    "TKA": "THYSSENKRUPP",
+    "EVK": "EVONIK INDUSTRIES",
+    "P911": "DR ING HC F PORSCHE PREF.",
+    "NDX1": "NORDEX",
+    "HAG": "HENSOLDT",
+    "PAH3": "PORSCHE AUTOMOBIL HLDG PREF",
+    "NEM": "NEMETSCHEK",
+    "EVD": "CTS EVENTIM",
+    "AIXA": "AIXTRON",
+    "TUI1": "TUI",
+    "RAA": "RATIONAL",
+    "LEG": "LEG IMMOBILIEN",
+    "R3NK": "RENK",
+    "FNTN": "FREENET",
+    "FPE3": "FUCHS PREF",
+    "NDA": "AURUBIS",
+    "BC8": "BECHTLE",
+    "PUM": "PUMA",
+    "FRA": "FRAPORT",
+    "KGX": "KION GROUP",
+    "TEG": "TAG IMMOBILIEN AG",
+    "AG1": "AUTO1 GROUP",
+    "SDF": "K + S",
+    "8TRA": "TRATON SE",
+    "FTK": "FLATEXDEGIRO N",
+    "DWS": "DWS GROUP GMBH & CO. KGAA",
+    "GBF": "BILFINGER",
+    "UTDI": "UNITED INTERNET",
+    "TKMS": "TKMS",
+    "JEN": "JENOPTIK",
+    "IOS": "IONOS GROUP",
+    "SZG": "SALZGITTER",
+    "AMV0": "AUMOVIO",
+    "WCH": "WACKER CHEMIE",
+    "DEZ": "DEUTZ",
+    "DHER": "DELIVERY HERO",
+    "KRN": "KRONES",
+    "HLE": "HELLA",
+    "WAF": "SILTRONIC",
+    "AT1": "AROUNDTOWN (FRA)",
+    "RRTL": "RTL GRP",
+    "SAX": "STROEER",
+    "LXS": "LANXESS",
+    "SHA0": "SCHAEFFLER AG",
+    "ELG": "ELMOS SEMICONDUCTOR",
+    "SMHN": "SUSS MICROTEC"
+  }
+}

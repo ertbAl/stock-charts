@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid-Cross Breadth</title>
+<style>
+:root { --bg:#0a0f17; --card:#0f1c2d; --border:rgba(45,217,195,.15); --accent:#2dd9c3; --muted:#7a8fa8; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:#f4f7fb; font-family:'Segoe UI',Arial,sans-serif; padding:20px; }
+header { margin-bottom:18px; }
+h1 { font-size:1.2rem; color:var(--accent); letter-spacing:.03em; }
+header .meta { color:var(--muted); font-size:.8rem; margin-top:4px; }
+header a { color:var(--accent); text-decoration:none; font-weight:700; }
+.note { color:#E5A23A; font-size:.75rem; margin-top:6px; }
+.hero { margin:0 0 22px; background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+.hero img { width:100%; display:block; }
+.hero figcaption { padding:8px 14px; border-top:1px solid var(--border); color:var(--muted); font-size:.8rem; }
+h2 { font-size:.9rem; color:var(--accent); margin:0 0 12px; letter-spacing:.03em; }
+main { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:14px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+.card img { width:100%; display:block; }
+figcaption { padding:8px 12px; border-top:1px solid var(--border); }
+.t { font-weight:700; font-size:.82rem; letter-spacing:.03em; }
+.s { color:var(--muted); font-size:.72rem; margin-top:3px; line-height:1.4; }
+.empty { color:var(--muted); grid-column:1/-1; padding:40px; text-align:center; }
+</style></head><body>
+<header>
+<h1>GRID-CROSS BREADTH</h1>
+<div class="meta">scope: DAX, MDAX, SDAX, TECDAX, SX5E, SXXP, SP500, DJI, NDX &middot; 2026-12-04
+ &middot; composite coverage 1185/1186
+ &middot; <a href="index.html">View cross cards</a></div>
+
+</header>
+<figure class='hero'><img src='breadth/breadth_COMPOSITE.png' alt='COMPOSITE breadth'><figcaption>COMPOSITE &middot; up 159 / down 65 &middot; net +94 &middot; thrust 0.71 &middot; coverage 1185/1186</figcaption></figure>
+<h2>BY INDEX</h2>
+<main>
+<figure class='card'><img src='breadth/breadth_DAX.png' loading='lazy' alt='DAX'><figcaption><div class='t'>DAX</div><div class='s'>up 0 / down 3 &middot; net -3 &middot; thrust 0.00<br>coverage 40/40</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_MDAX.png' loading='lazy' alt='MDAX'><figcaption><div class='t'>MDAX</div><div class='s'>up 5 / down 5 &middot; net +0 &middot; thrust 0.50<br>coverage 50/50</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_SDAX.png' loading='lazy' alt='SDAX'><figcaption><div class='t'>SDAX</div><div class='s'>up 6 / down 8 &middot; net -2 &middot; thrust 0.43<br>coverage 70/70</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_TECDAX.png' loading='lazy' alt='TECDAX'><figcaption><div class='t'>TECDAX</div><div class='s'>up 2 / down 4 &middot; net -2 &middot; thrust 0.33<br>coverage 30/30</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_SX5E.png' loading='lazy' alt='SX5E'><figcaption><div class='t'>SX5E</div><div class='s'>up 8 / down 5 &middot; net +3 &middot; thrust 0.62<br>coverage 50/50</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_SXXP.png' loading='lazy' alt='SXXP'><figcaption><div class='t'>SXXP</div><div class='s'>up 106 / down 43 &middot; net +63 &middot; thrust 0.71<br>coverage 600/600</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_SP500.png' loading='lazy' alt='SP500'><figcaption><div class='t'>SP500</div><div class='s'>up 45 / down 11 &middot; net +34 &middot; thrust 0.80<br>coverage 502/503</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_DJI.png' loading='lazy' alt='DJI'><figcaption><div class='t'>DJI</div><div class='s'>up 6 / down 2 &middot; net +4 &middot; thrust 0.75<br>coverage 30/30</div></figcaption></figure>
+<figure class='card'><img src='breadth/breadth_NDX.png' loading='lazy' alt='NDX'><figcaption><div class='t'>NDX</div><div class='s'>up 15 / down 4 &middot; net +11 &middot; thrust 0.79<br>coverage 101/101</div></figcaption></figure>
+</main>
+</body></html>

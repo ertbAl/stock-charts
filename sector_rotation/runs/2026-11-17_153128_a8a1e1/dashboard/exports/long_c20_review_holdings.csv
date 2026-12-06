@@ -1,0 +1,283 @@
+month,asof_date,snapshot_type,nav,regime,requested_equity,event_reason,sizing_event,initial_entry,orders,ticker,name,units,value,weight
+2019-03,2019-03-01,monthly review execution close,299676.4859360275,defensive,0.3333333333333333,initial,True,True,2,ZPDF.DE,Financials,2715.0,67250.55124282837,0.22441050398990756
+2019-03,2019-03-01,monthly review execution close,299676.4859360275,defensive,0.3333333333333333,initial,True,True,2,ZPDI.DE,Industrials,1218.0,32106.480743408203,0.1071371370467219
+2019-03,2019-03-01,monthly review execution close,299676.4859360275,defensive,0.3333333333333333,initial,True,True,2,TAGESGELD,Tagesgeld,,200319.4539497909,0.6684523589633705
+2019-03,2019-03-08,monthly review execution close,297567.7157264366,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,1273.0,33155.28509712219,0.11142097527677665
+2019-03,2019-03-08,monthly review execution close,297567.7157264366,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,2715.0,65974.49792861938,0.2217125529480215
+2019-03,2019-03-08,monthly review execution close,297567.7157264366,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,198437.932700695,0.6668664717752019
+2019-04,2019-04-08,monthly review execution close,301978.10093298333,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,2715.0,68037.89855003357,0.22530739262160246
+2019-04,2019-04-08,monthly review execution close,301978.10093298333,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1205.0,32703.699264526367,0.1082982479970763
+2019-04,2019-04-08,monthly review execution close,301978.10093298333,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,201236.50311842345,0.6663943593813214
+2019-05,2019-05-08,monthly review execution close,303316.8656393852,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,4030.0,68679.25926208496,0.2264274329662171
+2019-05,2019-05-08,monthly review execution close,303316.8656393852,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1205.0,32535.0,0.107264065027894
+2019-05,2019-05-08,monthly review execution close,303316.8656393852,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,202102.60637730025,0.666308502005889
+2019-06,2019-06-11,monthly review execution close,299592.87566561886,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,4030.0,65826.01852416992,0.21971823721749498
+2019-06,2019-06-11,monthly review execution close,299592.87566561886,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,1502.0,33892.63080215454,0.11312896118391924
+2019-06,2019-06-11,monthly review execution close,299592.87566561886,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,199874.2263392944,0.6671528015985858
+2019-07,2019-07-09,monthly review execution close,302361.4888217392,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,4030.0,68397.16049194336,0.22620989451559326
+2019-07,2019-07-09,monthly review execution close,302361.4888217392,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,1384.0,32357.918838500977,0.10701732871006588
+2019-07,2019-07-09,monthly review execution close,302361.4888217392,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,201606.4094912948,0.6667727767743405
+2019-08,2019-08-08,monthly review execution close,296820.7104003372,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDE.DE,Energy,4030.0,63617.58101463318,0.21432999378253934
+2019-08,2019-08-08,monthly review execution close,296820.7104003372,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDH.DE,Health care,1384.0,31596.71989440918,0.10645052311812433
+2019-08,2019-08-08,monthly review execution close,296820.7104003372,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,201606.4094912948,0.6792194830993362
+2019-09,2019-09-10,monthly review execution close,300698.5693339233,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,4030.0,67494.43674087524,0.22445878904705804
+2019-09,2019-09-10,monthly review execution close,300698.5693339233,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,1218.0,32611.949535369873,0.10845395642423085
+2019-09,2019-09-10,monthly review execution close,300698.5693339233,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,200592.18305767816,0.6670872545287111
+2019-10,2019-10-08,monthly review execution close,294974.6830880546,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,1218.0,31905.5096282959,0.10816355252688449
+2019-10,2019-10-08,monthly review execution close,294974.6830880546,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,2903.0,66159.37265777588,0.2242883082885668
+2019-10,2019-10-08,monthly review execution close,294974.6830880546,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,196909.8008019828,0.6675481391845487
+2019-11,2019-11-08,monthly review execution close,302317.5645521774,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,1218.0,35224.560092926025,0.11651509612120658
+2019-11,2019-11-08,monthly review execution close,302317.5645521774,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2700.0,65475.0,0.21657689686997852
+2019-11,2019-11-08,monthly review execution close,302317.5645521774,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,201618.00445925136,0.6669080070088149
+2019-12,2019-12-09,monthly review execution close,301493.54699507135,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,2174.0,35684.035037994385,0.11835754162452349
+2019-12,2019-12-09,monthly review execution close,301493.54699507135,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2700.0,64948.50082397461,0.21542252386926328
+2019-12,2019-12-09,monthly review execution close,301493.54699507135,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,200861.0111331024,0.6662199345062134
+2020-01,2020-01-09,monthly review execution close,302106.7005275077,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2700.0,64921.50020599365,0.21489592946013575
+2020-01,2020-01-09,monthly review execution close,302106.7005275077,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,1157.0,35774.440088272095,0.11841657277315082
+2020-01,2020-01-09,monthly review execution close,302106.7005275077,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,201410.760233242,0.6666874977667137
+2020-02,2020-02-10,monthly review execution close,307060.3445676002,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,2323.0,63383.05464553833,0.20641888725420998
+2020-02,2020-02-10,monthly review execution close,307060.3445676002,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,1157.0,38990.90088272095,0.12698123210155193
+2020-02,2020-02-10,monthly review execution close,307060.3445676002,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,204686.3890393409,0.666599880644238
+2020-03,2020-03-09,monthly review execution close,294826.6433124656,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,ZPDD.DE,Consumer discretionary,3014.0,78424.2813796997,0.2660013372556138
+2020-03,2020-03-09,monthly review execution close,294826.6433124656,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,ZPDF.DE,Financials,901.0,19551.700687408447,0.06631592202027346
+2020-03,2020-03-09,monthly review execution close,294826.6433124656,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,TAGESGELD,Tagesgeld,,196850.66124535745,0.6676827407241128
+2020-04,2020-04-08,monthly review execution close,295333.4587823219,defensive,0.3333333333333332,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,901.0,19700.364793777466,0.06670549579787975
+2020-04,2020-04-08,monthly review execution close,295333.4587823219,defensive,0.3333333333333332,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,3945.0,78655.40891647339,0.2663274565664673
+2020-04,2020-04-08,monthly review execution close,295333.4587823219,defensive,0.3333333333333332,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,196977.685072071,0.6669670476356528
+2020-05,2020-05-08,monthly review execution close,302414.579356182,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,2758.0,80795.6102104187,0.26716836993251614
+2020-05,2020-05-08,monthly review execution close,302414.579356182,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,901.0,19934.625,0.06591820090962322
+2020-05,2020-05-08,monthly review execution close,302414.579356182,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,201684.34414576332,0.6669134291578607
+2020-06,2020-06-08,monthly review execution close,311564.3674400558,normal,1.0,regime transition,True,False,3,ZPDD.DE,Consumer discretionary,6541.0,209246.5885028839,0.6715998694656327
+2020-06,2020-06-08,monthly review execution close,311564.3674400558,normal,1.0,regime transition,True,False,3,ZPDI.DE,Industrials,3738.0,101337.18228149414,0.32525279804659035
+2020-06,2020-06-08,monthly review execution close,311564.3674400558,normal,1.0,regime transition,True,False,3,TAGESGELD,Tagesgeld,,980.5966556777566,0.003147332487776931
+2020-07,2020-07-09,monthly review execution close,297004.9151506958,normal,1.0,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,6541.0,205943.38899230957,0.6934006088344263
+2020-07,2020-07-09,monthly review execution close,297004.9151506958,normal,1.0,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,4115.0,89562.97248840332,0.30155383941360175
+2020-07,2020-07-09,monthly review execution close,297004.9151506958,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1498.5536699828954,0.005045551751972024
+2020-08,2020-08-10,monthly review execution close,310972.6987360382,normal,1.0,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,6541.0,214675.61800384521,0.690335900471017
+2020-08,2020-08-10,monthly review execution close,310972.6987360382,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,3757.0,94732.7555732727,0.3046336734971206
+2020-08,2020-08-10,monthly review execution close,310972.6987360382,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1564.3251589202846,0.005030426031862447
+2020-09,2020-09-09,monthly review execution close,317074.95809061814,normal,1.0,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,8801.0,218880.87738609314,0.6903127219638023
+2020-09,2020-09-09,monthly review execution close,317074.95809061814,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,3757.0,96573.68471336365,0.30457682717965845
+2020-09,2020-09-09,monthly review execution close,317074.95809061814,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1620.3959911613492,0.0051104508565392595
+2020-10,2020-10-08,monthly review execution close,323998.87398989487,normal,1.0,no allocation event,False,False,0,ZPDM.DE,Materials,8801.0,224865.54328536987,0.6940318665810646
+2020-10,2020-10-08,monthly review execution close,323998.87398989487,normal,1.0,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3757.0,97512.93471336365,0.30096689384298586
+2020-10,2020-10-08,monthly review execution close,323998.87398989487,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,1620.3959911613492,0.0050012395759495365
+2020-11,2020-11-09,monthly review execution close,337058.8128250389,normal,1.0,no allocation event,False,False,0,ZPDM.DE,Materials,8801.0,237098.9447002411,0.7034349368082383
+2020-11,2020-11-09,monthly review execution close,337058.8128250389,normal,1.0,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3757.0,98339.47213363647,0.2917576054736854
+2020-11,2020-11-09,monthly review execution close,337058.8128250389,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,1620.3959911613492,0.004807457718076244
+2020-12,2020-12-08,monthly review execution close,333052.0737179985,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,3757.0,98452.18471336365,0.29560598021294704
+2020-12,2020-12-08,monthly review execution close,333052.0737179985,normal,1.0,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,8234.0,232898.6887435913,0.6992861090569009
+2020-12,2020-12-08,monthly review execution close,333052.0737179985,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1701.2002610435593,0.00510791073015206
+2021-01,2021-01-11,monthly review execution close,329544.0371456566,normal,1.0,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3757.0,97212.375,0.2949905446385992
+2021-01,2021-01-11,monthly review execution close,329544.0371456566,normal,1.0,no allocation event,False,False,0,ZPDU.DE,Utilities,8234.0,230634.34188461304,0.6998589441406703
+2021-01,2021-01-11,monthly review execution close,329544.0371456566,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,1697.3202610435592,0.00515051122073058
+2021-02,2021-02-08,monthly review execution close,336212.76401711657,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,3757.0,96799.10270690918,0.28791025525128827
+2021-02,2021-02-08,monthly review execution close,336212.76401711657,normal,1.0,pair switch - retain survivor,True,False,2,ZPDT.DE,Technology,4083.0,237671.42626190186,0.7069078027323258
+2021-02,2021-02-08,monthly review execution close,336212.76401711657,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1742.2350483055343,0.0051819420163859015
+2021-03,2021-03-08,monthly review execution close,327411.6446880913,normal,1.0,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,8192.0,228311.046875,0.6973210958715306
+2021-03,2021-03-08,monthly review execution close,327411.6446880913,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,3757.0,97456.58200645447,0.29765765386657667
+2021-03,2021-03-08,monthly review execution close,327411.6446880913,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1644.0158066368313,0.005021250261892801
+2021-04,2021-04-09,monthly review execution close,339056.25237127306,normal,1.0,no allocation event,False,False,0,ZPDH.DE,Health care,8192.0,234414.078125,0.6913722324409819
+2021-04,2021-04-09,monthly review execution close,339056.25237127306,normal,1.0,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3757.0,102998.15843963623,0.3037789680010127
+2021-04,2021-04-09,monthly review execution close,339056.25237127306,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,1644.0158066368313,0.004848799558005504
+2021-05,2021-05-10,monthly review execution close,347654.4185247307,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,3757.0,104707.59315299988,0.30118297819232637
+2021-05,2021-05-10,monthly review execution close,347654.4185247307,normal,1.0,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,7884.0,241171.56120300293,0.693710617073164
+2021-05,2021-05-10,monthly review execution close,347654.4185247307,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1775.26416872791,0.005106404734509724
+2021-06,2021-06-08,monthly review execution close,337819.1979188805,normal,1.0,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3757.0,103505.34713363647,0.30639273247724336
+2021-06,2021-06-08,monthly review execution close,337819.1979188805,normal,1.0,no allocation event,False,False,0,ZPDU.DE,Utilities,7884.0,232538.5866165161,0.6883521956391445
+2021-06,2021-06-08,monthly review execution close,337819.1979188805,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,1775.26416872791,0.005255071883612129
+2021-07,2021-07-09,monthly review execution close,346355.3625668144,defensive,0.3333333333333333,regime transition,True,False,2,ZPDS.DE,Consumer staples,3253.0,91783.39549636841,0.26499776072808096
+2021-07,2021-07-09,monthly review execution close,346355.3625668144,defensive,0.3333333333333333,regime transition,True,False,2,ZPDU.DE,Utilities,757.0,22929.5306930542,0.0662023261979405
+2021-07,2021-07-09,monthly review execution close,346355.3625668144,defensive,0.3333333333333333,regime transition,True,False,2,TAGESGELD,Tagesgeld,,231642.43637739183,0.6687999130739787
+2021-08,2021-08-09,monthly review execution close,346014.90143205645,normal,1.0,regime transition,True,False,4,ZPDD.DE,Consumer discretionary,4122.0,174628.53691864014,0.5046850184656866
+2021-08,2021-08-09,monthly review execution close,346014.90143205645,normal,1.0,regime transition,True,False,4,ZPDI.DE,Industrials,4769.0,171374.02154922485,0.4952793097637036
+2021-08,2021-08-09,monthly review execution close,346014.90143205645,normal,1.0,regime transition,True,False,4,TAGESGELD,Tagesgeld,,12.342964191484498,3.5671770609879833e-05
+2021-09,2021-09-09,monthly review execution close,346758.6115587197,defensive,0.3333333333333333,regime transition,True,False,2,ZPDD.DE,Consumer discretionary,1536.0,66032.642578125,0.1904282702058954
+2021-09,2021-09-09,monthly review execution close,346758.6115587197,defensive,0.3333333333333333,regime transition,True,False,2,ZPDI.DE,Industrials,1372.0,48918.65832519531,0.14107409793025855
+2021-09,2021-09-09,monthly review execution close,346758.6115587197,defensive,0.3333333333333333,regime transition,True,False,2,TAGESGELD,Tagesgeld,,231807.3106553994,0.668497631863846
+2021-10,2021-10-08,monthly review execution close,347230.1881334681,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1372.0,49124.46041870117,0.14147520030665867
+2021-10,2021-10-08,monthly review execution close,347230.1881334681,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2042.0,66620.25,0.19186191833756272
+2021-10,2021-10-08,monthly review execution close,347230.1881334681,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,231485.47771476695,0.6666628813557787
+2021-11,2021-11-08,monthly review execution close,355968.2770192207,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDI.DE,Industrials,1372.0,51834.15832519531,0.1456145439679067
+2021-11,2021-11-08,monthly review execution close,355968.2770192207,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDM.DE,Materials,2042.0,72501.21218109131,0.2036732396161711
+2021-11,2021-11-08,monthly review execution close,355968.2770192207,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,231632.90651293407,0.6507122164159221
+2021-12,2021-12-08,monthly review execution close,357092.86912471725,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDI.DE,Industrials,1372.0,52060.53958129883,0.1457899165248139
+2021-12,2021-12-08,monthly review execution close,357092.86912471725,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDM.DE,Materials,2042.0,73256.75,0.20514761378338964
+2021-12,2021-12-08,monthly review execution close,357092.86912471725,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,231775.57954341843,0.6490624696917965
+2022-01,2022-01-10,monthly review execution close,356052.5107662532,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1372.0,52266.34167480469,0.14679391408397424
+2022-01,2022-01-10,monthly review execution close,356052.5107662532,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,1917.0,66769.11351013184,0.1875260291422729
+2022-01,2022-01-10,monthly review execution close,356052.5107662532,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,237017.05558131667,0.6656800567737527
+2022-02,2022-02-08,monthly review execution close,352364.92756435875,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDI.DE,Industrials,1372.0,50057.420837402344,0.14206130327275396
+2022-02,2022-02-08,monthly review execution close,352364.92756435875,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDU.DE,Utilities,1917.0,65149.246170043945,0.18489140397817988
+2022-02,2022-02-08,monthly review execution close,352364.92756435875,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,237158.2605569125,0.6730472927490663
+2022-03,2022-03-08,monthly review execution close,357704.27742834727,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1372.0,50736.55937194824,0.1418393979985644
+2022-03,2022-03-08,monthly review execution close,357704.27742834727,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,1999.0,68535.7146949768,0.19159881225827774
+2022-03,2022-03-08,monthly review execution close,357704.27742834727,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,238432.0033614222,0.6665617897431578
+2022-04,2022-04-08,monthly review execution close,367072.3255046369,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDI.DE,Industrials,1372.0,52300.6385345459,0.14248047292218227
+2022-04,2022-04-08,monthly review execution close,367072.3255046369,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDM.DE,Materials,1999.0,76311.82347488403,0.2078931539444535
+2022-04,2022-04-08,monthly review execution close,367072.3255046369,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,238459.86349520698,0.6496263731333642
+2022-05,2022-05-09,monthly review execution close,360659.2521377724,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,1728.0,70053.12158203125,0.1942363080020774
+2022-05,2022-05-09,monthly review execution close,360659.2521377724,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1372.0,50290.65832519531,0.13944092111072254
+2022-05,2022-05-09,monthly review execution close,360659.2521377724,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,240315.47223054586,0.6663227708872002
+2022-06,2022-06-08,monthly review execution close,360713.4170738716,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,1903.0,69174.04709625244,0.1917700973182433
+2022-06,2022-06-08,monthly review execution close,360713.4170738716,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1372.0,50825.73748779297,0.14090337393073518
+2022-06,2022-06-08,monthly review execution close,360713.4170738716,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,240713.63248982624,0.6673265287510217
+2022-07,2022-07-11,monthly review execution close,357590.5436712,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDF.DE,Financials,1903.0,67508.92209625244,0.18878833148990104
+2022-07,2022-07-11,monthly review execution close,357590.5436712,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDI.DE,Industrials,1372.0,49330.26251220703,0.1379518093676593
+2022-07,2022-07-11,monthly review execution close,357590.5436712,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,240751.3590627405,0.6732598591424396
+2022-08,2022-08-08,monthly review execution close,365329.3024016063,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDF.DE,Financials,1903.0,70801.11848449707,0.19380082029846443
+2022-08,2022-08-08,monthly review execution close,365329.3024016063,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDI.DE,Industrials,1372.0,53638.34167480469,0.146821898276969
+2022-08,2022-08-08,monthly review execution close,365329.3024016063,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,240889.8422423045,0.6593772814245665
+2022-09,2022-09-09,monthly review execution close,366625.33802781336,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,1903.0,72941.99348449707,0.19895513462564735
+2022-09,2022-09-09,monthly review execution close,366625.33802781336,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,1357.0,49354.08855056763,0.1346172329933821
+2022-09,2022-09-09,monthly review execution close,366625.33802781336,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,244329.2559927486,0.6664276323809704
+2022-10,2022-10-10,monthly review execution close,358576.42742704944,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDF.DE,Financials,1903.0,68251.09819412231,0.19033905458832107
+2022-10,2022-10-10,monthly review execution close,358576.42742704944,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDM.DE,Materials,1357.0,45968.375,0.12819686818189419
+2022-10,2022-10-10,monthly review execution close,358576.42742704944,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,244356.9542329271,0.6814640772297846
+2022-11,2022-11-08,monthly review execution close,366374.0559803935,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,1811.0,72711.6527633667,0.1984628867041226
+2022-11,2022-11-08,monthly review execution close,366374.0559803935,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,1357.0,49530.5,0.13519106823068996
+2022-11,2022-11-08,monthly review execution close,366374.0559803935,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,244131.9032170268,0.6663460450651875
+2022-12,2022-12-08,monthly review execution close,365106.9967903281,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,1357.0,49564.427070617676,0.1357531559415206
+2022-12,2022-12-08,monthly review execution close,365106.9967903281,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,1855.0,71816.32528305054,0.19669939473740863
+2022-12,2022-12-08,monthly review execution close,365106.9967903281,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,243726.2444366599,0.6675474493210708
+2023-01,2023-01-10,monthly review execution close,362179.5473389187,normal,1.0,regime transition,True,False,3,ZPDD.DE,Consumer discretionary,2019.0,72037.9206161499,0.1989011283089892
+2023-01,2023-01-10,monthly review execution close,362179.5473389187,normal,1.0,regime transition,True,False,3,ZPDM.DE,Materials,8066.0,288238.5149230957,0.795844262993043
+2023-01,2023-01-10,monthly review execution close,362179.5473389187,normal,1.0,regime transition,True,False,3,TAGESGELD,Tagesgeld,,1903.1117996731157,0.00525460869796778
+2023-02,2023-02-08,monthly review execution close,375286.8866301524,normal,1.0,pair switch - retain survivor,True,False,4,ZPDF.DE,Financials,6734.0,262626.0,0.6998006308139927
+2023-02,2023-02-08,monthly review execution close,375286.8866301524,normal,1.0,pair switch - retain survivor,True,False,4,ZPDU.DE,Utilities,3044.0,110664.61860656738,0.29488005722839994
+2023-02,2023-02-08,monthly review execution close,375286.8866301524,normal,1.0,pair switch - retain survivor,True,False,4,TAGESGELD,Tagesgeld,,1996.2680235850332,0.005319311957607428
+2023-03,2023-03-08,monthly review execution close,366188.2018751031,normal,1.0,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,6561.0,254271.56200790405,0.6943739877633447
+2023-03,2023-03-08,monthly review execution close,366188.2018751031,normal,1.0,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,3044.0,110010.15814208984,0.30041972291507996
+2023-03,2023-03-08,monthly review execution close,366188.2018751031,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,1906.4817251092145,0.0052062893215753135
+2023-04,2023-04-11,monthly review execution close,366453.6959155762,defensive,0.3333333333333333,regime transition,True,False,3,ZPDD.DE,Consumer discretionary,632.0,24290.920867919922,0.06628646712712123
+2023-04,2023-04-11,monthly review execution close,366453.6959155762,defensive,0.3333333333333333,regime transition,True,False,3,ZPDT.DE,Technology,1382.0,97182.23957824707,0.2651965054832902
+2023-04,2023-04-11,monthly review execution close,366453.6959155762,defensive,0.3333333333333333,regime transition,True,False,3,TAGESGELD,Tagesgeld,,244980.53546940917,0.6685170273895884
+2023-05,2023-05-08,monthly review execution close,367007.5293950748,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,907.0,24470.85958480835,0.06667672356788641
+2023-05,2023-05-08,monthly review execution close,367007.5293950748,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDT.DE,Technology,1382.0,97735.04168701172,0.266302552016044
+2023-05,2023-05-08,monthly review execution close,367007.5293950748,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,244801.62812325463,0.6670207244160693
+2023-06,2023-06-08,monthly review execution close,376913.0606344576,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,907.0,25169.25,0.06677733575385425
+2023-06,2023-06-08,monthly review execution close,376913.0606344576,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDI.DE,Industrials,2541.0,101042.86344909668,0.2680800269404601
+2023-06,2023-06-08,monthly review execution close,376913.0606344576,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,250700.94718536086,0.6651426373056853
+2023-07,2023-07-11,monthly review execution close,379558.0019263341,normal,1.0,regime transition,True,False,3,ZPDE.DE,Energy,4411.0,122978.67629814148,0.32400496280937213
+2023-07,2023-07-11,monthly review execution close,379558.0019263341,normal,1.0,regime transition,True,False,3,ZPDT.DE,Technology,3158.0,255292.7084350586,0.6726052596425214
+2023-07,2023-07-11,monthly review execution close,379558.0019263341,normal,1.0,regime transition,True,False,3,TAGESGELD,Tagesgeld,,1286.617193134025,0.0033897775481064314
+2023-08,2023-08-08,monthly review execution close,384136.5818996489,normal,1.0,no allocation event,False,False,0,ZPDE.DE,Energy,4411.0,128977.63899040222,0.3357598444609894
+2023-08,2023-08-08,monthly review execution close,384136.5818996489,normal,1.0,no allocation event,False,False,0,ZPDT.DE,Technology,3158.0,253871.61807250977,0.6608889390774834
+2023-08,2023-08-08,monthly review execution close,384136.5818996489,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,1287.32483673691,0.0033512164615272393
+2023-09,2023-09-11,monthly review execution close,398586.0816349288,defensive,0.3333333333333333,regime transition,True,False,3,ZPDE.DE,Energy,852.0,26693.15993499756,0.06696962378994016
+2023-09,2023-09-11,monthly review execution close,398586.0816349288,defensive,0.3333333333333333,regime transition,True,False,3,ZPDM.DE,Materials,2924.0,106769.85821533203,0.26787151668061554
+2023-09,2023-09-11,monthly review execution close,398586.0816349288,defensive,0.3333333333333333,regime transition,True,False,3,TAGESGELD,Tagesgeld,,265123.0634845992,0.6651588595294441
+2023-10,2023-10-09,monthly review execution close,394531.2323003913,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,764.0,28168.67918395996,0.07139784351093571
+2023-10,2023-10-09,monthly review execution close,394531.2323003913,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2924.0,103436.5,0.26217569493014103
+2023-10,2023-10-09,monthly review execution close,394531.2323003913,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,262926.05311643134,0.6664264615589233
+2023-11,2023-11-08,monthly review execution close,391906.5015343422,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,2854.0,102744.0,0.2621645713907522
+2023-11,2023-11-08,monthly review execution close,391906.5015343422,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,764.0,27282.43930053711,0.06961466368566073
+2023-11,2023-11-08,monthly review execution close,391906.5015343422,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,261880.06223380507,0.6682207649235871
+2023-12,2023-12-08,monthly review execution close,398827.3705352755,normal,1.0,regime transition,True,False,2,ZPDF.DE,Financials,3128.0,119927.52047729492,0.3007003263500632
+2023-12,2023-12-08,monthly review execution close,398827.3705352755,normal,1.0,regime transition,True,False,2,ZPDH.DE,Health care,7549.0,276482.125,0.6932375895589284
+2023-12,2023-12-08,monthly review execution close,398827.3705352755,normal,1.0,regime transition,True,False,2,TAGESGELD,Tagesgeld,,2417.7250579805855,0.006062084091008349
+2024-01,2024-01-09,monthly review execution close,415212.3515507837,normal,1.0,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,3128.0,124400.56143188477,0.29960708289928994
+2024-01,2024-01-09,monthly review execution close,415212.3515507837,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,8664.0,288684.47735595703,0.6952694838622803
+2024-01,2024-01-09,monthly review execution close,415212.3515507837,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,2127.3127629418486,0.0051234332384297145
+2024-02,2024-02-08,monthly review execution close,424158.49409226526,defensive,0.3333333333333333,regime transition,True,False,4,ZPDM.DE,Materials,2764.0,102447.65620422363,0.2415315445314144
+2024-02,2024-02-08,monthly review execution close,424158.49409226526,defensive,0.3333333333333333,regime transition,True,False,4,ZPDU.DE,Utilities,1202.0,39732.11036682129,0.09367279194031311
+2024-02,2024-02-08,monthly review execution close,424158.49409226526,defensive,0.3333333333333333,regime transition,True,False,4,TAGESGELD,Tagesgeld,,281978.72752122034,0.6647956635282725
+2024-03,2024-03-08,monthly review execution close,432635.2967164045,normal,1.0,regime transition,True,False,2,ZPDM.DE,Materials,7788.0,308755.2635650635,0.7136617513837636
+2024-03,2024-03-08,monthly review execution close,432635.2967164045,normal,1.0,regime transition,True,False,2,ZPDU.DE,Utilities,3511.0,121498.15339279175,0.2808327344415327
+2024-03,2024-03-08,monthly review execution close,432635.2967164045,normal,1.0,regime transition,True,False,2,TAGESGELD,Tagesgeld,,2381.879758549279,0.005505514174703637
+2024-04,2024-04-08,monthly review execution close,445902.0899719685,defensive,0.3333333333333333,regime transition,True,False,3,ZPDS.DE,Consumer staples,3454.0,119594.75,0.2682085432869765
+2024-04,2024-04-08,monthly review execution close,445902.0899719685,defensive,0.3333333333333333,regime transition,True,False,3,ZPDU.DE,Utilities,826.0,29872.290756225586,0.06699293730178188
+2024-04,2024-04-08,monthly review execution close,445902.0899719685,defensive,0.3333333333333333,regime transition,True,False,3,TAGESGELD,Tagesgeld,,296435.04921574285,0.6647985194112415
+2024-05,2024-05-08,monthly review execution close,453566.6078065418,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3454.0,124689.39472961426,0.27490867401508007
+2024-05,2024-05-08,monthly review execution close,453566.6078065418,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDU.DE,Utilities,826.0,32259.430252075195,0.07112390924914538
+2024-05,2024-05-08,monthly review execution close,453566.6078065418,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,296617.7828248524,0.6539674167357747
+2024-06,2024-06-10,monthly review execution close,453217.747222302,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2942.0,118665.56730651855,0.26182903920643125
+2024-06,2024-06-10,monthly review execution close,453217.747222302,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,826.0,32507.229621887207,0.07172541194849218
+2024-06,2024-06-10,monthly review execution close,453217.747222302,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,302044.95029389625,0.6664455488450766
+2024-07,2024-07-09,monthly review execution close,449060.08782680746,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,ZPDH.DE,Health care,1687.0,68137.92897033691,0.15173454692908758
+2024-07,2024-07-09,monthly review execution close,449060.08782680746,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,ZPDS.DE,Consumer staples,2237.0,81337.32136535645,0.18112792379073878
+2024-07,2024-07-09,monthly review execution close,449060.08782680746,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,TAGESGELD,Tagesgeld,,299584.8374911141,0.6671375292801737
+2024-08,2024-08-08,monthly review execution close,451222.96837367455,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,1736.0,80654.55841064453,0.17874657112722925
+2024-08,2024-08-08,monthly review execution close,451222.96837367455,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,1687.0,69597.1868019104,0.15424123256126976
+2024-08,2024-08-08,monthly review execution close,451222.96837367455,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,300971.2231611196,0.667012196311501
+2024-09,2024-09-10,monthly review execution close,457885.3991537283,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,1736.0,85836.51947021484,0.18746288837525588
+2024-09,2024-09-10,monthly review execution close,457885.3991537283,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,1668.0,66778.3797454834,0.1458408149045686
+2024-09,2024-09-10,monthly review execution close,457885.3991537283,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,305270.49993803,0.6666962967201755
+2024-10,2024-10-08,monthly review execution close,466609.5224910496,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDD.DE,Consumer discretionary,1736.0,91278.88317871094,0.19562156102474704
+2024-10,2024-10-08,monthly review execution close,466609.5224910496,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDM.DE,Materials,1668.0,70047.65821838379,0.15012050728074763
+2024-10,2024-10-08,monthly review execution close,466609.5224910496,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,305282.9810939548,0.6542579316945052
+2024-11,2024-11-08,monthly review execution close,478614.43143980746,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,1736.0,102805.92211914062,0.21479904358477314
+2024-11,2024-11-08,monthly review execution close,478614.43143980746,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,56881.43766403198,0.11884605629821178
+2024-11,2024-11-08,monthly review execution close,478614.43143980746,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,318927.07165663486,0.666354900117015
+2024-12,2024-12-09,monthly review execution close,488647.3875036781,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDD.DE,Consumer discretionary,1736.0,112840.0,0.23092316235733612
+2024-12,2024-12-09,monthly review execution close,488647.3875036781,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDE.DE,Energy,1701.0,56677.319480895996,0.11598817660816693
+2024-12,2024-12-09,monthly review execution close,488647.3875036781,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,319130.06802278204,0.6530886610344968
+2025-01,2025-01-10,monthly review execution close,480692.3096543085,defensive,0.3333333333333332,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,56668.81266403198,0.1178899922588434
+2025-01,2025-01-10,monthly review execution close,480692.3096543085,defensive,0.3333333333333332,pair switch - retain survivor,True,False,2,ZPDU.DE,Utilities,2336.0,105341.9228515625,0.21914626203884874
+2025-01,2025-01-10,monthly review execution close,480692.3096543085,defensive,0.3333333333333332,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,318681.57413871406,0.662963745702308
+2025-02,2025-02-10,monthly review execution close,485092.5891691574,defensive,0.3333333333333332,no allocation event,False,False,0,ZPDE.DE,Energy,1701.0,57502.305519104004,0.11853882496451061
+2025-02,2025-02-10,monthly review execution close,485092.5891691574,defensive,0.3333333333333332,no allocation event,False,False,0,ZPDU.DE,Utilities,2336.0,108705.75964355469,0.22409280634391993
+2025-02,2025-02-10,monthly review execution close,485092.5891691574,defensive,0.3333333333333332,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,318884.5240064987,0.6573683686915694
+2025-03,2025-03-10,monthly review execution close,475222.77406758,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,53462.430519104004,0.11249972315405338
+2025-03,2025-03-10,monthly review execution close,475222.77406758,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,2617.0,104470.63520812988,0.21983507716587974
+2025-03,2025-03-10,monthly review execution close,475222.77406758,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,317289.7083403461,0.6676651996800669
+2025-04,2025-04-08,monthly review execution close,464530.5520464312,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,2104.0,106209.91903686523,0.22863925433746118
+2025-04,2025-04-08,monthly review execution close,464530.5520464312,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,48070.260389328,0.10348137528858002
+2025-04,2025-04-08,monthly review execution close,464530.5520464312,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,310250.372620238,0.6678793703739588
+2025-05,2025-05-08,monthly review execution close,469925.26404169534,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,48452.98603820801,0.10310785511184793
+2025-05,2025-05-08,monthly review execution close,469925.26404169534,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDM.DE,Materials,2930.0,108395.34687042236,0.23066507626796737
+2025-05,2025-05-08,monthly review execution close,469925.26404169534,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,313076.93113306497,0.6662270686201847
+2025-06,2025-06-09,monthly review execution close,473664.90884530806,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDE.DE,Energy,1701.0,48529.53116798401,0.10245540731798866
+2025-06,2025-06-09,monthly review execution close,473664.90884530806,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDM.DE,Materials,2930.0,111852.7477645874,0.23614320097568564
+2025-06,2025-06-09,monthly review execution close,473664.90884530806,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,313282.62991273665,0.6614013917063257
+2025-07,2025-07-09,monthly review execution close,474834.9962018247,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,50273.055519104004,0.10587479002439798
+2025-07,2025-07-09,monthly review execution close,474834.9962018247,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,2062.0,108090.03622436523,0.22763704674038487
+2025-07,2025-07-09,monthly review execution close,474834.9962018247,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,316471.90445835545,0.6664881632352172
+2025-08,2025-08-08,monthly review execution close,472127.3477480528,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,1701.0,48580.55909156799,0.10289715120991602
+2025-08,2025-08-08,monthly review execution close,472127.3477480528,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDH.DE,Health care,3182.0,108490.29388427734,0.22979031907758152
+2025-08,2025-08-08,monthly review execution close,472127.3477480528,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,315056.4947722074,0.6673125297125023
+2025-09,2025-09-09,monthly review execution close,480098.0369348373,normal,1.0,regime transition,True,False,2,ZPDE.DE,Energy,5457.0,161117.9229183197,0.33559379652324617
+2025-09,2025-09-09,monthly review execution close,480098.0369348373,normal,1.0,regime transition,True,False,2,ZPDH.DE,Health care,8719.0,316107.3543128967,0.6584225095588161
+2025-09,2025-09-09,monthly review execution close,480098.0369348373,normal,1.0,regime transition,True,False,2,TAGESGELD,Tagesgeld,,2872.7597036208317,0.0059836939179377345
+2025-10,2025-10-08,monthly review execution close,499411.789094223,defensive,0.3333333333333333,regime transition,True,False,2,ZPDE.DE,Energy,2374.0,72074.64144897461,0.14431906299147543
+2025-10,2025-10-08,monthly review execution close,499411.789094223,defensive,0.3333333333333333,regime transition,True,False,2,ZPDH.DE,Health care,2461.0,94440.875,0.18910421632474125
+2025-10,2025-10-08,monthly review execution close,499411.789094223,defensive,0.3333333333333333,regime transition,True,False,2,TAGESGELD,Tagesgeld,,332896.2726452484,0.6665767206837834
+2025-11,2025-11-10,monthly review execution close,500135.6830678465,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,2374.0,72822.44818878174,0.14560538400716935
+2025-11,2025-11-10,monthly review execution close,500135.6830678465,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,2660.0,94137.39837646484,0.18822371920960201
+2025-11,2025-11-10,monthly review execution close,500135.6830678465,defensive,0.3333333333333333,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,333175.83650259994,0.6661708967832286
+2025-12,2025-12-08,monthly review execution close,500775.1031847737,normal,1.0,regime transition,True,False,3,ZPDE.DE,Energy,5502.0,170011.79790115356,0.3394973049177794
+2025-12,2025-12-08,monthly review execution close,500775.1031847737,normal,1.0,regime transition,True,False,3,ZPDM.DE,Materials,8762.0,327961.6626739502,0.6549080826666824
+2025-12,2025-12-08,monthly review execution close,500775.1031847737,normal,1.0,regime transition,True,False,3,TAGESGELD,Tagesgeld,,2801.6426096699365,0.0055946124155381565
+2026-01,2026-01-09,monthly review execution close,532740.7040573395,normal,1.0,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,5502.0,176311.5799255371,0.3309519595231839
+2026-01,2026-01-09,monthly review execution close,532740.7040573395,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,9673.0,353693.231716156,0.6639125357278644
+2026-01,2026-01-09,monthly review execution close,532740.7040573395,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,2735.8924156464004,0.005135504748951815
+2026-02,2026-02-09,monthly review execution close,578986.373115971,normal,1.0,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,3193.0,191069.12048721313,0.330006247744525
+2026-02,2026-02-09,monthly review execution close,578986.373115971,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,9673.0,384937.017288208,0.6648464198156614
+2026-02,2026-02-09,monthly review execution close,578986.373115971,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,2980.2353405498684,0.005147332439813617
+2026-03,2026-03-09,monthly review execution close,569838.2947428423,normal,1.0,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,3193.0,188227.35243606567,0.3303171341283921
+2026-03,2026-03-09,monthly review execution close,569838.2947428423,normal,1.0,pair switch - retain survivor,True,False,2,ZPDF.DE,Financials,7493.0,378696.2268600464,0.6645678789119378
+2026-03,2026-03-09,monthly review execution close,569838.2947428423,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,2914.715446730168,0.005114986959669894
+2026-04,2026-04-09,monthly review execution close,574938.1524785528,normal,1.0,pair switch - retain survivor,True,False,2,ZPDD.DE,Consumer discretionary,3193.0,187333.30415344238,0.3258320974975314
+2026-04,2026-04-09,monthly review execution close,574938.1524785528,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,9832.0,384677.0,0.669075444622454
+2026-04,2026-04-09,monthly review execution close,574938.1524785528,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,2927.8483251103667,0.005092457880014469
+2026-05,2026-05-08,monthly review execution close,593303.9788242962,defensive,0.3333333333333333,regime transition,True,False,2,ZPDD.DE,Consumer discretionary,1205.0,77252.55073547363,0.1302073700711715
+2026-05,2026-05-08,monthly review execution close,593303.9788242962,defensive,0.3333333333333333,regime transition,True,False,2,ZPDS.DE,Consumer staples,3039.0,120055.6982460022,0.20235107555473864
+2026-05,2026-05-08,monthly review execution close,593303.9788242962,defensive,0.3333333333333333,regime transition,True,False,2,TAGESGELD,Tagesgeld,,395995.7298428203,0.6674415543740899
+2026-06,2026-06-08,monthly review execution close,588676.5790247836,normal,1.0,regime transition,True,False,3,ZPDF.DE,Financials,7362.0,394455.9734802246,0.6700724770360158
+2026-06,2026-06-08,monthly review execution close,588676.5790247836,normal,1.0,regime transition,True,False,3,ZPDS.DE,Consumer staples,4877.0,191446.640209198,0.3252153169170639
+2026-06,2026-06-08,monthly review execution close,588676.5790247836,normal,1.0,regime transition,True,False,3,TAGESGELD,Tagesgeld,,2773.965335361045,0.004712206046920477
+2026-07,2026-07-09,monthly review execution close,620546.0659558951,normal,1.0,no allocation event,False,False,0,ZPDF.DE,Financials,7362.0,424566.5265197754,0.6841821257310995
+2026-07,2026-07-09,monthly review execution close,620546.0659558951,normal,1.0,no allocation event,False,False,0,ZPDS.DE,Consumer staples,4877.0,193275.515209198,0.31146038273802373
+2026-07,2026-07-09,monthly review execution close,620546.0659558951,normal,1.0,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,2704.0242269217306,0.004357491530876802
+2026-08,2026-08-10,monthly review execution close,625281.9763536891,normal,1.0,pair switch - retain survivor,True,False,2,ZPDE.DE,Energy,10290.0,428063.98429870605,0.6845935121862089
+2026-08,2026-08-10,monthly review execution close,625281.9763536891,normal,1.0,pair switch - retain survivor,True,False,2,ZPDS.DE,Consumer staples,4877.0,194007.05404663086,0.310271303801169
+2026-08,2026-08-10,monthly review execution close,625281.9763536891,normal,1.0,pair switch - retain survivor,True,False,2,TAGESGELD,Tagesgeld,,3210.938008352256,0.0051351840126221664
+2026-09,2026-09-09,monthly review execution close,647965.8463844369,defensive,0.3333333333333333,regime transition,True,False,4,ZPDF.DE,Financials,2438.0,142111.02223205566,0.2193186925283427
+2026-09,2026-09-09,monthly review execution close,647965.8463844369,defensive,0.3333333333333333,regime transition,True,False,4,ZPDU.DE,Utilities,1604.0,74722.33853149414,0.11531832881074648
+2026-09,2026-09-09,monthly review execution close,647965.8463844369,defensive,0.3333333333333333,regime transition,True,False,4,TAGESGELD,Tagesgeld,,431132.4856208872,0.6653629786609109
+2026-10,2026-10-08,monthly review execution close,644519.8160723908,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,ZPDE.DE,Energy,1496.0,70700.95748901367,0.10969555276027809
+2026-10,2026-10-08,monthly review execution close,644519.8160723908,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,ZPDS.DE,Consumer staples,3519.0,143575.19731521606,0.22276304581314857
+2026-10,2026-10-08,monthly review execution close,644519.8160723908,defensive,0.3333333333333333,pair switch - retain survivor,True,False,4,TAGESGELD,Tagesgeld,,430243.661268161,0.6675414014265734
+2026-11,2026-11-09,monthly review execution close,654707.3008845105,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDE.DE,Energy,1496.0,67462.12182617188,0.10304165194894031
+2026-11,2026-11-09,monthly review execution close,654707.3008845105,defensive,0.3333333333333333,no allocation event,False,False,0,ZPDS.DE,Consumer staples,3519.0,156718.6644630432,0.23937210452872004
+2026-11,2026-11-09,monthly review execution close,654707.3008845105,defensive,0.3333333333333333,no allocation event,False,False,0,TAGESGELD,Tagesgeld,,430526.5145952955,0.6575862435223397
